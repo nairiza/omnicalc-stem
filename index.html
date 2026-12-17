@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OmniCalc STEM | Calculadora Cientifica Modular</title>
+  <link rel="stylesheet" href="styles/glass-theme.css" />
+  <link rel="stylesheet" href="styles/layout.css" />
+</head>
+<body>
+  <div class="bg-orb orb-1" aria-hidden="true"></div>
+  <div class="bg-orb orb-2" aria-hidden="true"></div>
+  <div class="bg-orb orb-3" aria-hidden="true"></div>
+
+  <div class="app-shell">
+    <header class="glass-panel app-header">
+      <div class="brand">
+        <div class="brand-dot"></div>
+        <div>
+          <h1>OmniCalc STEM</h1>
+          <p class="subtitle">Motor seguro sin eval() | Graficador Cartesiano | Auditoria SHA-256</p>
+        </div>
+      </div>
+      <div class="header-badges">
+        <span class="badge badge-cyan" id="angleBadge">Modo: RAD</span>
+        <span class="badge badge-violet" id="auditCountBadge">SHA-256: 0 registros</span>
+      </div>
+    </header>
+
+    <nav class="glass-panel tab-nav" id="tabNav" aria-label="Modulos STEM">
+      <button class="tab-btn active" data-tab="math">Cientifica y Plano</button>
+      <button class="tab-btn" data-tab="physics">Fisica</button>
+      <button class="tab-btn" data-tab="chemistry">Quimica</button>
+      <button class="tab-btn" data-tab="biology">Biologia Cuantitativa</button>
+      <button class="tab-btn" data-tab="audit">Auditoria SHA-256</button>
+    </nav>
+
+    <main class="workspace">
+      <section class="glass-panel panel-controls" id="controlsPanel"></section>
+
+      <section class="output-column">
+        <div class="glass-panel panel-result" id="resultPanel">
+          <div class="empty-state">
+            <h2>Listo para calcular</h2>
+            <p>Selecciona un modulo, ingresa datos y obtendras resultado, grafica interactiva, fundamentos paso a paso y firma criptografica SHA-256.</p>
+          </div>
+        </div>
+
+        <div class="glass-panel panel-canvas" id="canvasPanel">
+          <div class="canvas-header">
+            <h3 id="canvasTitle">Plano Cartesiano / Grafica Analitica</h3>
+            <span class="canvas-meta" id="canvasMeta">f(x) = sin(x)</span>
+          </div>
+          <canvas id="mainCanvas"></canvas>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
